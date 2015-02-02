@@ -2,7 +2,7 @@
 You can build the project using [CMake](http://www.cmake.org/). CMake is a tool that generates cross-platform C/C++ projects, so you should be able to work with Visual Studio or Makefiles, provided everything is set up correctly.
 
 ## Building on Windows
-In due time.
+Currently, CMake can't accurately find wxWidgets or Intel TBB when they're installed on Windows. This causes CMake to fail when generating a Visual Studio project. Until this is resolved, you may need to use a Linux virtual machine to build the project.
 
 ## Building on Linux
 Make sure you have CMake and all the necessary libraries (wxWidgets, TBB, etc.) installed. This can usually be done easily with your distribution's package manager, but you can install them manually otherwise. On Ubuntu/Mint/Debian/etc. this might translate to opening a terminal and entering:
