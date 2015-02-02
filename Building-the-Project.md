@@ -30,7 +30,7 @@ make
 If all goes well, `make` will leave two executables in your build directory. `torus` and `torus_test`, at least until we come up with a better name.
 ```
 ./torus # Runs the program.
-./torus_run # Runs all the tests.
+./torus_test # Runs all the tests.
 ```
 
 ### Creating an Eclipse Project
