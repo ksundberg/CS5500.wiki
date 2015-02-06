@@ -7,8 +7,10 @@ Currently, CMake can't accurately find wxWidgets or Intel TBB when they're insta
 ## Building on Linux
 Make sure you have CMake and all the necessary libraries (wxWidgets, TBB, etc.) installed. This can usually be done easily with your distribution's package manager, but you can install them manually otherwise. On Ubuntu/Mint/Debian/etc. this might translate to opening a terminal and entering:
 ```
-sudo apt-get install libtbb-dev libwxgtk2.8-dev libwxgtk2.8-dbg
+sudo apt-get install libtbb-dev libwxgtk3.0-dev libwxgtk3.0-dbg
 ```
+(EDIT: if you try to install with wxWidgets 2.8--rather than 3.0--the project may not compile)
+
 
 Next, download the repository and cd into the project root directory. For example, if you just need to build the project without making any changes to it,
 ```
