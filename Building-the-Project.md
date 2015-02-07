@@ -2,7 +2,7 @@
 You can build the project using [CMake](http://www.cmake.org/). CMake is a tool that generates cross-platform C/C++ projects, so you should be able to work with Visual Studio or Makefiles, provided everything is set up correctly.
 
 ## Building on Windows
-Currently, CMake can't accurately Intel TBB on Windows. This causes CMake the build files from CMake to not compile however errors and other problems in the files can still be seen in Visual Studio.
+Currently, CMake can't accurately find Intel TBB on Windows. This causes CMake the build files from CMake to not compile however errors and other problems in the files can still be seen in Visual Studio.
 
 In order to get CMake to recognize wxWidgets you will need to download wxWidges then build it using the compiler correct compiler.  If you are using Visual Studio there is a   Instructions for how to do this can be found in wxWidgets download under the docs folder in the "install" file.  
 
