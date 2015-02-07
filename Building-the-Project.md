@@ -2,7 +2,7 @@
 You can build the project using [CMake](http://www.cmake.org/). CMake is a tool that generates cross-platform C/C++ projects, so you should be able to work with Visual Studio or Makefiles, provided everything is set up correctly.
 
 ## Building on Windows
-In order to get CMake to recognize wxWidgets you will need to download wxWidgets, then build it using the correct compiler for the IDE you want cmake to build the files for.  Instructions for how to do this with several compilers can be found in wxWidgets download under the docs folder in the "install" file.  Below are instructions for how to build wxWidgets for Visual Studio.
+In order to get CMake to recognize wxWidgets you will need to download and install wxWidgets, then build it using the correct compiler for the IDE you want cmake to build the files for.  Instructions for how to do this with several compilers can be found in wxWidgets download under the docs folder in the "install" file.  Below are instructions for how to build wxWidgets for Visual Studio.
 
 In order to do this for Visual Studio you will need to open a developer command prompt for your Visual Studio version. On my computer I found a shortcut in "C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Tools\Shortcuts". After opening the developer command prompt, navigate to %WXWIN%\build\msw.  Build the project using the command shown below.
 ```
