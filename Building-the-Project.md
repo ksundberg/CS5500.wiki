@@ -2,7 +2,17 @@
 You can build the project using [CMake](http://www.cmake.org/). CMake is a tool that generates cross-platform C/C++ projects, so you should be able to work with Visual Studio or Makefiles, provided everything is set up correctly.
 
 ## Building on Windows
-Currently, CMake can't accurately find wxWidgets or Intel TBB when they're installed on Windows. This causes CMake to fail when generating a Visual Studio project. Until this is resolved, you may need to use a Linux virtual machine to build the project.
+Currently, CMake can't accurately Intel TBB on Windows. This causes CMake the build files from CMake to not compile however errors and other problems in the files can still be seen in Visual Studio.
+
+In order to get CMake to recognize wxWidgets you will need to download wxWidges then build it using the compiler correct compiler.  If you are using Visual Studio there is a   Instructions for how to do this can be found in wxWidgets download under the docs folder in the "install" file.  
+
+In order to do this you will need to open a developer command prompt for your Visual Studio version. On my computer this could be found in this folder "C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Tools\Shortcuts". After opening the developer command prompt navigate to you wxWidgets folder then %WXWIN%\build\msw and any of the below. Additional information about the differences can be found in the install file. 
+> nmake /f makefile.vc  
+  To build the default debug configuration as a static library.
+> nmake /f makefile.vc BUILD=release
+  To build the default release configuration as a static library.
+> nmake /f makefile.vc BUILD=release SHARED=1
+  To build the default release configuration as a dynamic library.
 
 ## Building on Linux
 Make sure you have CMake and all the necessary libraries (wxWidgets, TBB, etc.) installed. This can usually be done easily with your distribution's package manager, but you can install them manually otherwise. On Ubuntu/Mint/Debian/etc. this might translate to opening a terminal and entering:
