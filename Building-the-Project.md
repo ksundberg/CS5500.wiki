@@ -6,7 +6,7 @@ Currently, CMake can't accurately find Intel TBB on Windows. This causes the bui
 
 In order to get CMake to recognize wxWidgets you will need to download wxWidgets, then build it using the correct compiler.  Instructions for how to do this can be found in wxWidgets download under the docs folder in the "install" file.  Below are instructions for how to build wxWidgets for Visual Studio.
 
-In order to do this for Visual Studio you will need to open a developer command prompt for your Visual Studio version. On my computer this is found in this folder "C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Tools\Shortcuts". After opening the developer command prompt, navigate to %WXWIN%\build\msw.  Build the project using the command shown below.
+In order to do this for Visual Studio you will need to open a developer command prompt for your Visual Studio version. On my computer I found a shortcut in "C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Tools\Shortcuts". After opening the developer command prompt, navigate to %WXWIN%\build\msw.  Build the project using the command shown below.
 ```
  nmake /f makefile.vc  
 ```
