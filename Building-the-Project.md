@@ -33,7 +33,7 @@ cd CS5500
 
 Now, we can use CMake to generate a Makefile for us. CMake requires both,
 * **A source directory**: the project root where CMakeLists.txt lives
-* **A build directory**: where to generate a Makefile to compile the project in this case. 
+* **A build directory**: where to generate a Makefile to compile the project. 
 
 The canonical way to do this is to create a build directory in the project, and run `cmake` on the project root.
 ```
