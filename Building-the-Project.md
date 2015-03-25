@@ -1,7 +1,9 @@
 # Building
-You can build the project using [CMake](http://www.cmake.org/). CMake is a tool that generates cross-platform C/C++ projects, so you should be able to work with Visual Studio or Makefiles, provided everything is set up correctly.
+You can build the project using [CMake](http://www.cmake.org/). CMake is a tool that generates cross-platform C/C++ projects, so you should be able to work with Visual Studio or Makefiles in theory, provided everything is set up correctly.
 
 ## Building on Windows
+Unfortunately, we haven't been able to get a successful build on Windows yet. Because of this, it would probably be best to use a Linux virtual machine for development. We've made some progress in getting CMake to recognize wxWidgets, but getting CMake to recognize the other dependencies is a bit of a headache.
+
 In order to get CMake to recognize wxWidgets you will need to download and install wxWidgets, then build it using the correct compiler for the IDE you want cmake to build the files for.  Instructions for how to do this with several compilers can be found in wxWidgets download under the docs folder in the "install" file.  Below are instructions for how to build wxWidgets for Visual Studio.
 
 In order to do this for Visual Studio you will need to open a developer command prompt for your Visual Studio version. On my computer I found a shortcut in "C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Tools\Shortcuts". After opening the developer command prompt, navigate to %WXWIN%\build\msw.  Build the project using the command shown below.
@@ -15,8 +17,10 @@ CMake still can't accurately find Intel TBB on Windows.  However once you have i
 ## Building on Linux
 Make sure you have CMake and all the necessary libraries (wxWidgets, TBB, etc.) installed. This can usually be done easily with your distribution's package manager, but you can install them manually otherwise. On Ubuntu/Mint/Debian/etc. this might translate to opening a terminal and entering:
 ```
-sudo apt-get install libtbb-dev libwxgtk3.0-dev libwxgtk3.0-dbg
+sudo apt-get install g++ cmake libtbb-dev libwxgtk3.0-dev freeglut3-dev libglew-dev libglm-dev
 ```
+These dependencies may change as the project progresses.
+
 (EDIT: if you try to install with wxWidgets 2.8--rather than 3.0--the project may not compile)
 
 
@@ -27,7 +31,11 @@ cd CS5500
 ```
 (Note: if you want to change the code to make a pull request, you'll need to fork the repo before cloning it. [Further reading](https://help.github.com/articles/fork-a-repo/))  
 
-Now, we can use CMake to generate a Makefile for us. CMake requires both a source directory--the project root where CMakeLists.txt lives--and a build directory--where to generate a Makefile in this case. The canonical way to do this is to create a build directory in the project, and run `cmake` on the project root.
+Now, we can use CMake to generate a Makefile for us. CMake requires both,
+* **A source directory**: the project root where CMakeLists.txt lives
+* **A build directory**: where to generate a Makefile to compile the project in this case. 
+
+The canonical way to do this is to create a build directory in the project, and run `cmake` on the project root.
 ```
 mkdir build
 cd build
